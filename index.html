@@ -1,1 +1,26 @@
-html
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script async src="https://telegram.org/js/telegram-web-app.js"></script>
+<style>
+  body{font-family:sans-serif;margin:0;padding:16px;background:var(--tg-theme-bg-color,#fff);color:var(--tg-theme-text-color,#000)}
+  .card{background:var(--tg-theme-secondary-bg-color,#f1f1f1);border-radius:14px;padding:14px;margin-bottom:12px;line-height:1.9}
+  .stars{font-size:28px;text-align:center}
+  button{width:100%;padding:14px;border:0;border-radius:12px;font-size:16px;margin-bottom:10px;background:var(--tg-theme-button-color,#2481cc);color:var(--tg-theme-button-text-color,#fff)}
+</style>
+</head>
+<body>
+<div class="card stars">⭐️ 100 استارز</div>
+<div class="card">⛔️ برای برداشت حداقل ۳۰۰ استارز لازم است.</div>
+<div class="card"><b>🎁 جوایز روزانه:</b><br>
+🔥 ۲۰ نفر نفری 100 استارز⭐️<br>
+💥 ۵ نفر اکانت پرمیوم ۳ ماهه💎<br>
+💟 ۲ نفر نفری ۵۰۰ هزار تومان 🎁</div>
+<div class="card">☑️ در کانال عضو بمانید و روی پست‌ها ریکشن بزنید. اگر لفت بدهید موجودی صفر می‌شود⚠️</div>
+<button onclick="Telegram.WebApp.openTelegramLink('https://t.me/linkdoonifun')">📢 رفتن به کانال</button>
+<button onclick="Telegram.WebApp.close()">بستن</button>
+<script>window.addEventListener('load',function(){if(window.Telegram&&Telegram.WebApp){Telegram.WebApp.ready();Telegram.WebApp.expand();}});</script>
+</body>
+</html>
